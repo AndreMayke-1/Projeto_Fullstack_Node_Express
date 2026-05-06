@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Node</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Hospital <span>Node</span></h1>
+</header>
+
+<main>
+    <nav class="sidebar">
+        <button onclick="buscarDados('medicos', event)">Médicos</button>
+        <button onclick="buscarDados('pacientes', event)">Pacientes</button>
+        <button onclick="buscarDados('consultas', event)">Consultas</button>
+    </nav>
+
+    <section class="content">
+
+        <!-- ABAS -->
+        <div class="tabs">
+            <button onclick="mostrarAba('dados')" id="btn-dados" class="active">Dados</button>
+            <button onclick="mostrarAba('cadastro')" id="btn-cadastro">Cadastrar</button>
+        </div>
+
+        <!-- DADOS -->
+        <div id="dados">
+            <table id="tabela" style="display:none;">
+                <thead id="thead"></thead>
+                <tbody id="tbody"></tbody>
+            </table>
+        </div>
+
+        <!-- CADASTRO -->
+        <div id="cadastro" style="display:none;">
+            <input id="nome" placeholder="Nome">
+            <input id="cpf" placeholder="CPF">
+            <input id="dataNascimento" type="date">
+            <input id="telefone" placeholder="Telefone">
+
+            <button onclick="cadastrarPaciente()">Cadastrar</button>
+        </div>
+
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
